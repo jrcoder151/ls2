@@ -1,0 +1,5 @@
+print("welcome")
+print(2)
+print("yes \n")
+print("hello",5)
+print("hello",end="&")
